@@ -11,6 +11,7 @@ Source for **<https://zirize.github.io/>** — project pages and write-ups.
 | [Building QEMU for retro guests: integer scaling, a non-blocking LPT and CUE/BIN audio CDs](https://zirize.github.io/qemu-retro-patches/) | This repository, under `qemu-retro-patches/` |
 | [An Android VNC client built for playing games, not for desk work](https://zirize.github.io/vncviewer-for-games/) | [vncviewer-for-games](https://github.com/zirize/vncviewer-for-games) |
 | [TigerVNC client-side scaling for vncviewer](https://zirize.github.io/tigervnc-client-scaling/) | [tigervnc-client-scaling](https://github.com/zirize/tigervnc-client-scaling) |
+| [kwin-x2vnc: x2vnc for KDE Plasma on Wayland](https://zirize.github.io/kwin-x2vnc/) | [kwin-x2vnc](https://github.com/zirize/kwin-x2vnc) |
 | [Networking for Windows 98, Mac OS 9 and DOS: SMB1, AFP, NAT and a PDF printer on Alpine Linux](https://zirize.github.io/alpine-vde-router/) | [alpine-vde-router](https://github.com/zirize/alpine-vde-router) |
 | [Scream sender for PipeWire — stream Linux audio over the network as raw PCM](https://zirize.github.io/pipewire-scream/) | [pipewire-scream](https://github.com/zirize/pipewire-scream) |
 | [screamplay — play audio files over the network with the Scream protocol](https://zirize.github.io/screamplay/) | [screamplay](https://github.com/zirize/screamplay) |
