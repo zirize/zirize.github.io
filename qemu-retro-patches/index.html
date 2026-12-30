@@ -99,9 +99,9 @@ git clone https://github.com/zirize/qemu-parallel-port-freeze.git
 git clone https://github.com/zirize/qemu-cue-bin.git
 
 cd qemu
-git checkout -b retro 5f664cd37a      # QEMU 11.1.50, the base all thirteen patches were checked on
+git checkout -b retro v11.2.0         # the base all thirteen patches were checked on
 
-git am ../qemu-wayland-scaler/patches/qemu-master/000[1-9]-*.patch
+git am ../qemu-wayland-scaler/patches/qemu-11.2.0/000[1-9]-*.patch
 git am ../qemu-parallel-port-freeze/patches/0001-parallel-nonblocking-tx.patch
 git am ../qemu-cue-bin/patches/000[1-3]-*.patch
 
@@ -160,10 +160,10 @@ ninja -C build</code></pre>
 <p>An XP VM that first booted on an unpatched QEMU has cached “no CD-DA” for the drive under <code>HKLM\SYSTEM\CurrentControlSet\Control\Class\{4D36E965-E325-11CE-BFC1-08002BE10318}\0000\DigitalAudio</code> (<code>CDDASupported = 0</code>, <code>CDDAAccurate = 0</code>) and never re-checks. In Device Manager, <strong>uninstall <em>QEMU DVD-ROM</em></strong> and <strong>scan for hardware changes</strong> (or reboot), then tick the checkbox again. Deleting the <code>DigitalAudio</code> key and rebooting works too.</p>
 
 <h2>Verified</h2>
-<p>On 2026-11-24 all thirteen patches (scaler 1–9, parallel port 1, CUE/BIN 1–3) were applied in the order above onto QEMU <code>5f664cd37a</code> with no conflicts, and <code>qemu-system-i386</code> was built with the configure line above. Its <code>-help</code> lists <code>scaler=</code> and <code>zoom-to-fit=</code> on the SDL display line only, and the binary passes the <code>qemu-cue-bin</code> Linux test on <code>pc</code> and <code>q35</code>. Guest-level testing of each feature is described on its own page.</p>
+<p>On 2026-12-30 all thirteen patches (scaler 1–9, parallel port 1, CUE/BIN 1–3) were applied in the order above onto QEMU <code>v11.2.0</code> with no conflicts, and both targets were built with the configure line above. The <code>-help</code> output lists <code>scaler=</code> on the SDL display line, and the <code>qemu-system-i386</code> binary passes the <code>qemu-cue-bin</code> Linux test on <code>pc</code> and <code>q35</code>. Windows 98 SE and Windows XP guests start on this patch set and play audio CDs, and changing the disc, the four scalers and the mouse work. The parallel port was tested in a Windows guest with the same code on QEMU 11.1.50, not on 11.2.0. Guest-level testing of each feature is described on its own page.</p>
 
 <h2>Not submitted upstream</h2>
-<p>QEMU <a href="https://www.qemu.org/docs/master/devel/code-provenance.html">declines contributions that include or derive from AI-generated content</a>, and all three series were written with Claude. None of them are in QEMU. They are offered as-is under QEMU's licence (GPL-2.0-or-later).</p>
+<p>QEMU does not take <a href="https://www.qemu.org/docs/master/devel/llm-usage.html">large contributions written mostly with AI tools</a>, and all three series were written with Claude. None of them are in QEMU. They are offered as-is under QEMU's licence (GPL-2.0-or-later).</p>
 
 </main>
 <footer>
